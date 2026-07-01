@@ -1,0 +1,21 @@
+!SESSION 2026-07-01 13:23:08.003 -----------------------------------------------
+eclipse.buildId=Version 1.3.0
+java.version=1.8.0_242
+java.vendor=AdoptOpenJDK
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-07-01 13:23:23.600
+!MESSAGE Log4j initialized with config file D:\Controllers\2026\STM32\Baremetal\Timer\.metadata\.log4j.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-07-01 13:23:24.897
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 4 4 2026-07-01 13:23:25.503
+!MESSAGE com.st.stm32cube.ide.mcu.ide/META-INF/version/build_ref file not found, build reference will not be reported into properties
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-01 13:25:29.833
+!MESSAGE Indexed 'timer' (0 sources, 0 headers) in 0.001 sec: 0 declarations; 0 references; 0 unresolved inclusions; 0 syntax errors; 0 unresolved names (0%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-07-01 13:25:34.614
+!MESSAGE Indexed 'timer' (23 sources, 70 headers) in 2.47 sec: 3,486 declarations; 13,062 references; 0 unresolved inclusions; 126 syntax errors; 3,280 unresolved names (17%)
